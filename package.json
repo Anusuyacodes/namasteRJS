@@ -1,0 +1,19 @@
+{
+  "name": "react-js",
+  "version": "1.0.0",
+  "description": "This is a full course of react.",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "react",
+    "course",
+    "anusuya"
+  ],
+  "author": "Anusuya",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  }
+}
